@@ -2,6 +2,10 @@
 
 Loja de camisas de futebol feita como projeto final da disciplina de Desenvolvimento Web.
 
+**Site publicado:** https://camisa10-shop.vercel.app
+
+**API:** https://camisa10-api.onrender.com
+
 ## Objetivo
 
 O projeto foi desenvolvido a partir do T-Burguer, a hamburgueria construída nas aulas. A base foi mantida e o segmento mudou para uma loja de camisas de futebol. Além da troca de tema, foram feitas melhorias de usabilidade, a publicação do sistema e um backend próprio no lugar do json-server.
@@ -44,27 +48,31 @@ O endereço da API fica na variável `VUE_APP_API_BASE_URL`. O arquivo `.env.dev
 
 É preciso ter o Node.js 20.12 ou mais recente e um banco PostgreSQL.
 
-Backend:
+**Backend:**
 
-```
+```bash
 cd backend
 npm install
 ```
 
 Copie o arquivo `.env.example` para `.env`, preencha a `DATABASE_URL` com os dados do banco e inicie a API, que roda na porta 3000:
 
-```
+```bash
 npm start
 ```
 
-Frontend, em outro terminal, na pasta `t-burguer`:
+**Frontend**, em outro terminal, na pasta `t-burguer`:
 
-```
+```bash
 npm install
 npm run serve
 ```
 
-Para gerar a versão de produção, use `npm run build`.
+Para gerar a versão de produção, use:
+
+```bash
+npm run build
+```
 
 ## Publicação
 

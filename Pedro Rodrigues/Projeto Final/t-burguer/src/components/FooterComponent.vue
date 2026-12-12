@@ -17,7 +17,7 @@
       </div>
       <hr class="border-secondary" />
       <p class="text-center text-light small mb-0">
-        © 2026 Camisa 10 — Projeto de Desenvolvimento Web
+        © 2026 Camisa 10. Projeto de Desenvolvimento Web
       </p>
     </div>
   </footer>

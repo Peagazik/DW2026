@@ -118,7 +118,6 @@ export default {
       listaPedidosRealizados: [],
       listaStatusPedido: [],
       carregando: false,
-      // id do pedido que está sendo alterado ou excluído (null = nenhum)
       pedidoProcessando: null,
       mensagemAlerta: "",
       tipoAlerta: "info",
@@ -186,7 +185,6 @@ export default {
           );
           return;
         }
-        // Remove o pedido da tabela sem precisar recarregar a página
         this.listaPedidosRealizados = this.listaPedidosRealizados.filter(
           (pedido) => pedido.id !== id
         );
@@ -215,7 +213,6 @@ export default {
           body: JSON.stringify({ statusId: novoStatus }),
         });
         if (!response.ok) {
-          // Volta o select para o status que continua salvo
           event.target.value = pedido.statusId;
           this.mostrarAlerta(
             "danger",
@@ -253,8 +250,6 @@ export default {
     },
   },
   async mounted() {
-    // Mensagem deixada pela página de personalização após criar o pedido.
-    // É apagada logo em seguida para não reaparecer ao atualizar a página.
     const mensagemPedido = sessionStorage.getItem("mensagemPedido");
     if (mensagemPedido) {
       sessionStorage.removeItem("mensagemPedido");

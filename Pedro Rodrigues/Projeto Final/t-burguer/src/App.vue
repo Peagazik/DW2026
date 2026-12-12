@@ -23,7 +23,6 @@ body {
   background-color: #f4f5f7;
 }
 
-/* Mantém o rodapé no fim da tela mesmo em páginas com pouco conteúdo */
 #app {
   display: flex;
   flex-direction: column;
@@ -34,8 +33,11 @@ body {
   color: #2c3e50;
 }
 
-/* Verde da logo, usado sobre fundos escuros */
 .text-verde {
   color: #54d12e;
+}
+
+.btn {
+  border-radius: 3px;
 }
 </style>

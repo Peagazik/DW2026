@@ -32,7 +32,6 @@ export default {
       validator: (valor) =>
         ["success", "danger", "warning", "info"].includes(valor),
     },
-    // Lista opcional exibida abaixo da mensagem (ex.: campos obrigatórios)
     itens: { type: Array, default: () => [] },
   },
   emits: ["fechar"],

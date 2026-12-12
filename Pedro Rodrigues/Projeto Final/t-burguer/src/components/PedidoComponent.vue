@@ -37,7 +37,6 @@
         </div>
 
         <form v-else @submit.prevent="criarPedido" novalidate>
-          <!-- fieldset desabilitado bloqueia todos os campos de uma vez -->
           <fieldset :disabled="enviando || erroCarregamento">
             <p class="small text-muted">
               Campos marcados com <span class="text-danger">*</span> são
@@ -250,7 +249,6 @@ export default {
       this.listaAcessoriosSelecionados.forEach((acessorio) => {
         total += acessorio.valor;
       });
-      // Arredonda para 2 casas e evita resultados como 189.79999999
       return Math.round(total * 100) / 100;
     },
   },
@@ -330,7 +328,6 @@ export default {
       return erros;
     },
     async criarPedido() {
-      // Impede um segundo envio enquanto o primeiro está em andamento
       if (this.enviando) {
         return;
       }
@@ -385,7 +382,6 @@ export default {
           return;
         }
         const pedido = await response.json();
-        // A mensagem fica guardada até a página de pedidos exibi-la e apagá-la
         sessionStorage.setItem(
           "mensagemPedido",
           `Pedido nº ${pedido.id} de ${pedido.nome} realizado com sucesso!`
@@ -410,7 +406,6 @@ export default {
   },
   async mounted() {
     this.carregando = true;
-    // As duas consultas rodam ao mesmo tempo; cada uma trata o próprio erro
     await Promise.all([this.getTamanhos(), this.getOpcionais()]);
     this.carregando = false;
   },

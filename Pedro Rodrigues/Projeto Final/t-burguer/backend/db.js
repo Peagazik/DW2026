@@ -9,7 +9,6 @@ if (!process.env.DATABASE_URL) {
 
 const pool = new Pool({ connectionString: process.env.DATABASE_URL });
 
-// Sem este tratamento, uma queda do banco derrubaria o servidor inteiro
 pool.on("error", (erro) => {
   console.error(
     "Erro na conexão com o banco de dados:",

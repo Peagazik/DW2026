@@ -12,7 +12,6 @@
     </div>
 
     <template v-else-if="listaLimitadas.length || listaTradicionais.length">
-      <!-- Edições limitadas: vêm da chave "limitado" do /menu -->
       <section class="mb-5">
         <h2 class="h3 fw-bold mb-1">
           <i class="bi bi-star-fill text-warning"></i> Edições limitadas
@@ -183,7 +182,6 @@ export default {
       }
     },
     selecionar(camisaSelecionada) {
-      // Envia apenas o id; o preço é buscado novamente no servidor
       this.$router.push({
         path: "/config-pedido",
         query: { id: camisaSelecionada.id },
@@ -201,5 +199,3 @@ export default {
   },
 };
 </script>
-
-<style scoped></style>

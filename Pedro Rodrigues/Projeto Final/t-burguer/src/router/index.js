@@ -24,7 +24,6 @@ const routes = [
 const router = createRouter({
   history: createWebHistory(process.env.BASE_URL),
   routes,
-  // Ao abrir um link com # (ex.: /#produtos), rola até a seção indicada
   scrollBehavior(to) {
     if (to.hash) {
       return { el: to.hash, behavior: "smooth" };

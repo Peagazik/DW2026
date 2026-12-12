@@ -1,7 +1,6 @@
 const fs = require("fs");
 const path = require("path");
 
-// Em desenvolvimento as variáveis vêm do arquivo .env; na hospedagem, do painel
 const arquivoEnv = path.join(__dirname, ".env");
 if (fs.existsSync(arquivoEnv)) {
   process.loadEnvFile(arquivoEnv);
@@ -23,7 +22,6 @@ app.use((req, res) => {
   res.status(404).json({ erro: "Rota não encontrada." });
 });
 
-// Express 5 encaminha para cá também os erros das rotas async
 app.use((erro, req, res, next) => {
   if (erro.type === "entity.parse.failed") {
     return res.status(400).json({ erro: "JSON inválido." });

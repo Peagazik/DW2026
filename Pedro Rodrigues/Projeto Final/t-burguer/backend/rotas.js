@@ -34,7 +34,6 @@ function formatarPedido(linha) {
   };
 }
 
-// Troca os itens enviados pelo frontend pelos itens oficiais do catálogo (mesmo id)
 function buscarItens(enviados, lista, nomeCampo, erros) {
   if (enviados === undefined) {
     return [];
@@ -116,7 +115,6 @@ function validarPedido(corpo) {
   };
 }
 
-// A soma é feita em centavos para evitar erros de arredondamento
 function calcularTotal(pedido) {
   let centavos = Math.round(pedido.camisa.valor * 100);
   if (pedido.estampa) {

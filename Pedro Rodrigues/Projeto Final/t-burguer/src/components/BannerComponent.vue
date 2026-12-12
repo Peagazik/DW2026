@@ -1,5 +1,4 @@
 <template>
-  <!-- A camada escura sobre a foto deixa o texto legível -->
   <div
     class="banner text-bg-dark d-flex align-items-center"
     :style="{
@@ -31,10 +30,8 @@ export default {
     verCatalogo() {
       const secao = document.getElementById("produtos");
       if (secao) {
-        // Já está no catálogo: só rola até os produtos
         secao.scrollIntoView({ behavior: "smooth" });
       } else {
-        // Está em outra página: abre o catálogo já na seção de produtos
         this.$router.push({ path: "/", hash: "#produtos" });
       }
     },
@@ -45,5 +42,11 @@ export default {
 <style scoped>
 .banner {
   min-height: 250px;
+}
+
+@media (min-width: 768px) {
+  .banner {
+    min-height: 300px;
+  }
 }
 </style>

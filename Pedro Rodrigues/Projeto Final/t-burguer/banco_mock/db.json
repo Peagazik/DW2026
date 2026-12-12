@@ -99,19 +99,19 @@
     "limitado": [
       {
         "id": 1,
-        "nome": "Argentina 2022 — Messi",
+        "nome": "Argentina 2022 Messi",
         "categoria": "selecao",
         "foto": "/img/camisas/argentina-2022-messi.jpg",
-        "descricao": "Camisa titular da Argentina campeã do mundo em 2022, em homenagem a Messi.",
+        "descricao": "Camisa titular da Argentina campeã do mundo em 2022, em homenagem ao GOAT",
         "valor": 249.9,
         "eh_limitada": true
       },
       {
         "id": 2,
-        "nome": "Brasil 2002 — Retrô",
+        "nome": "Brasil 2002 Retrô",
         "categoria": "selecao",
         "foto": "/img/camisas/brasil-2002-retro.jpg",
-        "descricao": "Versão retrô da camisa amarela do pentacampeonato mundial de 2002.",
+        "descricao": "Versão retrô da amarelinha do pentaca em 2002.",
         "valor": 229.9,
         "eh_limitada": true
       }
@@ -122,7 +122,7 @@
         "nome": "Barcelona",
         "categoria": "clube",
         "foto": "/img/camisas/barcelona.jpg",
-        "descricao": "Camisa titular do Barcelona com as tradicionais listras azul e grená.",
+        "descricao": "Camisa titular do Barcelona, o melhor time do mundo",
         "valor": 159.9,
         "eh_limitada": false
       },
@@ -131,7 +131,7 @@
         "nome": "Real Madrid",
         "categoria": "clube",
         "foto": "/img/camisas/real-madrid.jpg",
-        "descricao": "Camisa titular branca do Real Madrid, o maior campeão da Europa.",
+        "descricao": "Camisa titular branca do Real Madrid, o maior ladrão da Europa",
         "valor": 159.9,
         "eh_limitada": false
       },
@@ -140,7 +140,7 @@
         "nome": "Flamengo",
         "categoria": "clube",
         "foto": "/img/camisas/flamengo.jpg",
-        "descricao": "Camisa titular rubro-negra do Flamengo, o Manto Sagrado.",
+        "descricao": "Camisa titular rubro-negra do Flamengo, o Manto Sagrado do maior",
         "valor": 149.9,
         "eh_limitada": false
       },
@@ -149,7 +149,7 @@
         "nome": "Corinthians",
         "categoria": "clube",
         "foto": "/img/camisas/corinthians.jpg",
-        "descricao": "Camisa titular branca do Corinthians, o Timão.",
+        "descricao": "Camisa titular branca do Corinthians, simples igual o time",
         "valor": 149.9,
         "eh_limitada": false
       },
@@ -164,10 +164,10 @@
       },
       {
         "id": 8,
-        "nome": "Portugal",
-        "categoria": "selecao",
-        "foto": "/img/camisas/portugal.jpg",
-        "descricao": "Camisa titular vermelha e verde da Seleção Portuguesa.",
+        "nome": "Bayern de Munique",
+        "categoria": "clube",
+        "foto": "/img/camisas/bayern.jpg",
+        "descricao": "Camisa titular vermelha do Bayern de Munique, o gigante da Alemanha",
         "valor": 169.9,
         "eh_limitada": false
       }
